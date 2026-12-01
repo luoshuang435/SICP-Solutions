@@ -12,7 +12,8 @@ $$F_n=\frac{\varphi^n-\psi^n}{\sqrt{5}}$$
 ---
 ## 基例
 当 $n=0$：
-$$\frac{\varphi^0-\psi^0}{\sqrt{5}}=\frac{1-1}{\sqrt{5}}=0=F_0$$ 
+$$\frac{\varphi^0-\psi^0}{\sqrt{5}}=\frac{1-1}{\sqrt{5}}=0=F_0$$
+
 当 $n=1$：
 $$\frac{\varphi^1-\psi^1}{\sqrt{5}}=\frac{\sqrt{5}}{\sqrt{5}}=1=F_1$$
 基例成立。
