@@ -18,7 +18,7 @@ $$\frac{\varphi^1-\psi^1}{\sqrt{5}}=\frac{\sqrt{5}}{\sqrt{5}}=1=F_1$$
 基例成立。
 
 ## 归纳假设
-假设对于 $n=k$ 和 $n=k-1$（$k\ge 1$），公式成立：
+假设对于 $n=k$ 和 $n=k-1$，公式成立：
 $$
 F_k=\frac{\varphi^k-\psi^k}{\sqrt{5}},\quad
 F_{k-1}=\frac{\varphi^{k-1}-\psi^{k-1}}{\sqrt{5}}
