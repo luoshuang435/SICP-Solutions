@@ -44,8 +44,6 @@ F_k=\frac{\varphi^k-\psi^k}{\sqrt{5}},\quad
 F_{k-1}=\frac{\varphi^{k-1}-\psi^{k-1}}{\sqrt{5}}
 $$
 
-### 归纳递推
-
 又 $\varphi,\psi$ 满足 $r^2=r+1$ ，所以：
 
 $$
@@ -63,7 +61,7 @@ F_{k+1} &= F_k + F_{k-1} \\
 \end{aligned}
 $$
 
-所以 $n=k+1$ 时公式也成立。
+所以 $n=k+1$ 时公式也成立。归纳完成。
 
 ### 结论
 
