@@ -46,7 +46,7 @@ $$
 
 ### 归纳递推
 
-$\varphi,\psi$ 是方程 $r^2=r+1$ 的根，满足：
+又 $\varphi,\psi$ 满足 $r^2=r+1$ ，所以：
 
 $$
 \varphi^{k+1}=\varphi^{k}+\varphi^{k-1},\quad \psi^{k+1}=\psi^{k}+\psi^{k-1}
