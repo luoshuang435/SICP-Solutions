@@ -1,32 +1,45 @@
-### 证明（数学归纳法）
-**步骤1：基例验证**
-- 当 $n = 0$：
-$$\frac{1}{\sqrt{5}}\big(\varphi^0-\psi^0\big)=\frac{1}{\sqrt{5}}(1-1)=0=F_0$$
-- 当 $n = 1$：
-$$\frac{1}{\sqrt{5}}\big(\varphi^1-\psi^1\big)
-=\frac{1}{\sqrt{5}}\left(\frac{1+\sqrt{5}}{2}-\frac{1-\sqrt{5}}{2}\right)
-=\frac{1}{\sqrt{5}}\cdot\frac{2\sqrt{5}}{2}=1=F_1$$
-$n=0,1$ 公式成立。
+# 用数学归纳法证明比内公式（斐波那契通项）
+已知斐波那契数列定义：
+$$F_0=0,\ F_1=1,\quad F_{n}=F_{n-1}+F_{n-2}\quad(n\ge 2)$$
+求证：
+$$F_n=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^n-\left(\frac{1-\sqrt{5}}{2}\right)^n\right]$$
 
-**步骤2：归纳假设**
-假设对于 $n=k$ 和 $n=k+1$，公式都成立：
-$$F_k=\frac{1}{\sqrt{5}}\big(\varphi^k-\psi^k\big),\quad
-F_{k+1}=\frac{1}{\sqrt{5}}\big(\varphi^{k+1}-\psi^{k+1}\big)$$
+记
+$$\varphi=\frac{1+\sqrt{5}}{2},\quad \psi=\frac{1-\sqrt{5}}{2}$$
+公式简写：
+$$F_n=\frac{\varphi^n-\psi^n}{\sqrt{5}}$$
 
-**步骤3：归纳递推，证明 $n=k+2$ 成立**
-由斐波那契递推：$F_{k+2}=F_{k+1}+F_k$
+---
+## 基例
+当 $n=0$：
+$$\frac{\varphi^0-\psi^0}{\sqrt{5}}=\frac{1-1}{\sqrt{5}}=0=F_0$$
+当 $n=1$：
+$$\frac{\varphi^1-\psi^1}{\sqrt{5}}=\frac{\sqrt{5}}{\sqrt{5}}=1=F_1$$
+基例成立。
+
+## 归纳假设
+假设对于 $n=k$ 和 $n=k-1$（$k\ge 1$），公式成立：
+$$
+F_k=\frac{\varphi^k-\psi^k}{\sqrt{5}},\quad
+F_{k-1}=\frac{\varphi^{k-1}-\psi^{k-1}}{\sqrt{5}}
+$$
+
+## 归纳递推
+$\varphi,\psi$ 是方程 $r^2=r+1$ 的根，满足：
+$$\varphi^{k+1}=\varphi^{k}+\varphi^{k-1},\quad \psi^{k+1}=\psi^{k}+\psi^{k-1}$$
+
+由递推定义：
+$$
 \begin{aligned}
-F_{k+2}
-&= \frac{1}{\sqrt{5}}(\varphi^{k+1}-\psi^{k+1}) + \frac{1}{\sqrt{5}}(\varphi^{k}-\psi^{k}) \\
-&= \frac{1}{\sqrt{5}}\Big[\varphi^k(\varphi+1) - \psi^k(\psi+1)\Big] \\
-&= \frac{1}{\sqrt{5}}\big(\varphi^k\cdot\varphi^2 - \psi^k\cdot\psi^2\big) \\
-&= \frac{1}{\sqrt{5}}\big(\varphi^{k+2} - \psi^{k+2}\big)
+F_{k+1} &= F_k + F_{k-1} \\
+&= \frac{\varphi^k-\psi^k}{\sqrt{5}} + \frac{\varphi^{k-1}-\psi^{k-1}}{\sqrt{5}} \\
+&= \frac{(\varphi^k+\varphi^{k-1}) - (\psi^k+\psi^{k-1})}{\sqrt{5}} \\
+&= \frac{\varphi^{k+1}-\psi^{k+1}}{\sqrt{5}}
 \end{aligned}
-所以 $n=k+2$ 时通项公式也成立。
+$$
+所以 $n=k+1$ 时公式也成立。
 
-**步骤4：归纳结论**
-由数学归纳法，对所有非负整数 $n\ge 0$，
-$$
-\boldsymbol{F_n=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^n-\left(\frac{1-\sqrt{5}}{2}\right)^n\right]}
-$$
+## 结论
+由数学归纳法，对所有整数 $n\ge 0$，
+$$\boldsymbol{F_n=\frac{\varphi^n-\psi^n}{\sqrt{5}}}$$
 成立。
