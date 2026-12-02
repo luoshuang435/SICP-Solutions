@@ -65,10 +65,4 @@ $$
 
 ### 结论
 
-由数学归纳法，对所有整数 $n\ge 0$，
 
-$$
-\boldsymbol{F_n=\frac{\varphi^n-\psi^n}{\sqrt{5}}}
-$$
-
-成立。
