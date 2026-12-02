@@ -65,4 +65,39 @@ $$
 
 ### 结论
 
+下一步我们注意到，由于 $-1 < \psi < 0$，于是：
+$$
+-1 < \psi^n < 1
+$$
 
+又因为 $\sqrt{5} > 2$，可得：
+$$
+-\frac12 < -\frac{1}{\sqrt{5}} < \frac{\psi^n}{\sqrt{5}} < \frac{1}{\sqrt{5}} < \frac12
+$$
+
+现在我们可以把 $\text{Fib}(n)$ 拆成两项：
+$$
+\text{Fib}(n) = \frac{\varphi^n - \psi^n}{\sqrt{5}} = \frac{\varphi^n}{\sqrt{5}} - \frac{\psi^n}{\sqrt{5}}
+$$
+
+该式可以改写为：
+$$
+\frac{\varphi^n}{\sqrt{5}} = \text{Fib}(n) + \frac{\psi^n}{\sqrt{5}}
+$$
+
+对不等式
+$$
+-\frac12 < \frac{\psi^n}{\sqrt{5}} < \frac12
+$$
+的两侧同时加上 $\text{Fib}(n)$，得到：
+$$
+\text{Fib}(n)-\frac12 < \text{Fib}(n) + \frac{\psi^n}{\sqrt{5}} < \text{Fib}(n)+\frac12
+$$
+
+也就是：
+$$
+\text{Fib}(n)-\frac12 < \frac{\varphi^n}{\sqrt{5}} < \text{Fib}(n)+\frac12
+$$
+
+这说明 $\dfrac{\varphi^n}{\sqrt{5}}$ 和 $\text{Fib}(n)$ 的差值永远小于 $\dfrac12$。
+由此证明：$\boldsymbol{\text{Fib}(n)}$ 是离 $\boldsymbol{\dfrac{\varphi^n}{\sqrt{5}}}$ 最近的整数。
