@@ -63,7 +63,7 @@ $$
 
 所以 $n=k+1$ 时公式也成立。归纳完成。
 
-### 结论
+### 最后证明
 
 下一步我们注意到，由于 $-1 < \psi < 0$，于是：
 
@@ -108,4 +108,4 @@ $$
 $$
 
 这说明 $\dfrac{\varphi^n}{\sqrt{5}}$ 和 $\text{Fib}(n)$ 的差值永远小于 $\dfrac12$。
-由此证明：$\boldsymbol{\text{Fib}(n)}$ 是离 $\boldsymbol{\dfrac{\varphi^n}{\sqrt{5}}}$ 最近的整数。
+由此证明： $\boldsymbol{\text{Fib}(n)}$ 是离 $\boldsymbol{\dfrac{\varphi^n}{\sqrt{5}}}$ 最近的整数。
