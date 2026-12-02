@@ -16,11 +16,11 @@ F_{k+1}=\frac{1}{\sqrt{5}}\big(\varphi^{k+1}-\psi^{k+1}\big)$$
 **步骤3：归纳递推，证明 $n=k+2$ 成立**
 由斐波那契递推：$F_{k+2}=F_{k+1}+F_k$
 \begin{aligned}
-F_{k+2} &= F_{k+1} + F_k \\
+F_{k+2}
 &= \frac{1}{\sqrt{5}}(\varphi^{k+1}-\psi^{k+1}) + \frac{1}{\sqrt{5}}(\varphi^{k}-\psi^{k}) \\
-&= \frac{1}{\sqrt{5}}\Big[\varphi^k(\varphi+1)-\psi^k(\psi+1)\Big] \\
-&= \frac{1}{\sqrt{5}}\big(\varphi^k \cdot \varphi^2 - \psi^k \cdot \psi^2\big) \\
-&= \frac{1}{\sqrt{5}}\big(\varphi^{k+2}-\psi^{k+2}\big)
+&= \frac{1}{\sqrt{5}}\Big[\varphi^k(\varphi+1) - \psi^k(\psi+1)\Big] \\
+&= \frac{1}{\sqrt{5}}\big(\varphi^k\cdot\varphi^2 - \psi^k\cdot\psi^2\big) \\
+&= \frac{1}{\sqrt{5}}\big(\varphi^{k+2} - \psi^{k+2}\big)
 \end{aligned}
 所以 $n=k+2$ 时通项公式也成立。
 
